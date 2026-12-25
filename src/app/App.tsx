@@ -37,6 +37,7 @@ const LabelStudioPage = page(
   'LabelStudioPage',
 )
 const MediaPage = page(() => import('../pages/MediaPage'), 'MediaPage')
+const IsopodsPage = page(() => import('../pages/IsopodsPage'), 'IsopodsPage')
 const ReptilesPage = page(() => import('../pages/ReptilesPage'), 'ReptilesPage')
 const PlantDetailsPage = page(
   () => import('../pages/PlantDetailsPage'),
@@ -136,6 +137,8 @@ export function App() {
             <Route path="feeders/print/:type/:id" element={<DymoPrintPage />} />
             <Route element={<AppLayout />}>
               <Route index element={<DashboardPage />} />
+              <Route path="isopods" element={<IsopodsPage />} />
+              <Route path="isopods/:colonyId" element={<IsopodsPage />} />
               <Route path="reptiles" element={<ReptilesPage />} />
               <Route path="reptiles/:reptileId" element={<ReptilesPage />} />
               <Route

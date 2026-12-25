@@ -13,7 +13,7 @@ export function Sidebar({ drawer = false, onNavigate }: SidebarProps) {
   return (
     <aside
       className={cn(
-        'flex h-full w-[280px] shrink-0 flex-col border-r border-sidebar-border bg-sidebar px-4 py-5',
+        'flex h-full w-[280px] shrink-0 flex-col border-r border-sidebar-border bg-sidebar px-4 py-5 overflow-y-auto',
         !drawer && 'hidden lg:flex',
       )}
     >
@@ -55,7 +55,7 @@ export function Sidebar({ drawer = false, onNavigate }: SidebarProps) {
         ))}
       </nav>
 
-      <div className="relative mt-auto overflow-hidden rounded-[1.25rem] border border-sidebar-border/80 bg-gradient-to-br from-surface-muted to-accent-soft/60 p-5 shadow-sm">
+      <div className="relative mt-auto shrink-0 overflow-hidden rounded-[1.25rem] border border-sidebar-border/80 bg-gradient-to-br from-surface-muted to-accent-soft/60 p-5 shadow-sm">
         <span
           className="absolute -right-5 -top-5 size-16 rounded-full bg-accent/10"
           aria-hidden="true"
