@@ -21,6 +21,8 @@ const syncedTables = [
   'feeder_settings',
   'nfc_tags',
   'label_templates',
+  'isopod_colonies',
+  'isopod_events',
 ] as const
 
 export function RealtimeSync({ children }: PropsWithChildren) {

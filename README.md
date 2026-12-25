@@ -115,6 +115,16 @@ git diff --check
 
 `npm run build` includes strict TypeScript checking.
 
+## Isopod collection
+
+The Isopods navigation entry supports colony identification, morphs, enclosure and
+substrate details, target conditions, estimated population, and dated care logs.
+Log a population count to update the latest estimate; archive colonies to retain
+their history. Isopod records use Dexie when no cloud configuration is present,
+or owner-scoped Supabase tables when configured. Before using the cloud section,
+apply `20261225031914_isopod_collection.sql` through the normal migration workflow.
+Local isopod records are not transferred automatically by the legacy import wizard.
+
 ## Two-device verification
 
 1. On the laptop, sign in and import the local collection if prompted.

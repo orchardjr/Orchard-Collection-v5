@@ -1,5 +1,6 @@
 import Dexie, { type Table } from 'dexie'
 
+import type { IsopodColony, IsopodEvent } from '../models/Isopod'
 import type { SilkwormCohort, SilkwormEvent } from '../models/Silkworm'
 import type {
   CricketBatch,
@@ -61,6 +62,9 @@ export class OrchardDatabase extends Dexie {
 
   silkwormCohorts!: Table<SilkwormCohort, string>
   silkwormEvents!: Table<SilkwormEvent, string>
+
+  isopodColonies!: Table<IsopodColony, string>
+  isopodEvents!: Table<IsopodEvent, string>
 
   constructor() {
     super('orchard-collection')
@@ -186,6 +190,11 @@ export class OrchardDatabase extends Dexie {
     this.version(11).stores({
       silkwormCohorts: 'id',
       silkwormEvents: 'id, cohortId',
+    })
+
+    this.version(12).stores({
+      isopodColonies: 'id, status, species',
+      isopodEvents: 'id, colonyId, occurredAt',
     })
   }
 }

@@ -11,6 +11,7 @@ import {
   Tags,
   Bug,
   Turtle,
+  Shell,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -30,6 +31,7 @@ export const navigationItems: NavigationItem[] = [
   { label: 'Tasks', path: '/tasks', icon: ListTodo },
   { label: 'Feeders', path: '/feeders', icon: Bug },
   { label: 'Reptiles', path: '/reptiles', icon: Turtle },
+  { label: 'Isopods', path: '/isopods', icon: Shell },
   { label: 'Label Studio', path: '/label-studio', icon: Tags },
   { label: 'Analytics', path: '/analytics', icon: BarChart3 },
   { label: 'Settings', path: '/settings', icon: Settings },
